@@ -101,7 +101,7 @@ paginabullyng/
 1. **Clonar Repositorio:**
    ```bash
    cd C:/xampp/htdocs/
-   git clone [URL-DEL-REPOSITORIO]
+   git clone https://github.com/CarlosA158/prevencion-bullying-web.git
    ```
 2. **Iniciar Servidores en XAMPP Control Panel:** prender Apache y MySQL
 3. **Importar Base de Datos:**
