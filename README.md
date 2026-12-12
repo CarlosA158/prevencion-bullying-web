@@ -199,9 +199,8 @@ git push origin main
 ---
 
 ##  10. Conclusiones
-
-Este proyecto nos sirvio para aprender a hacer una pagina completa con PHP y MySQL y ademas el tema si importa en la escuela
+nos sirvio para aprender a hacer una pagina con php y mysql y ademas el tema si importa en la escuela
 Lo que mas nos costo fue que algo que servia en la compu con XAMPP no siempre servia igual en el hosting porque cambian los datos de la base y las restricciones
 Tambien aprendimos que validar en el navegador ayuda a quien llena el formulario pero la validacion que de verdad protege los datos es la del servidor
 Y que es mejor usar consultas preparadas y escapar el texto desde el principio que arreglar fallas al final
-Git nos ayudo a regresar a una version anterior cuando algun cambio rompia la pagina
+git nos ayudo a regresar a una version anterior cuando algun cambio rompia la pagina
